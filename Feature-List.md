@@ -10,15 +10,22 @@ Coders' Gambit is a chess web app designed to show and develop growing engineeri
 * Logged-out users are directed to a splash page asking them to log in again.
 
 
-## 1. Games
+## 1a. and 1b. Games and Moves
 * Logged-in users can create a game. 
-* Logged-in users can play the game by moving the pieces.
+* Logged-in users can edit their game by creating moves.
+* Logged-in users can see all of their current games with all of their current positions.
+* Logged-in users can select a game to continue playing and continue to add moves.
+* Logged-in users can delete their moves by pressing the undo button - they can then replace that move if they wish.
+* Logged-in users can delete their saved games.
 
 
-## 2. Background
-* Logged-in users can customize their themes. 
-* Logged-in users can edit their themes.
-* Logged-in users will see their themes reflected as they navigate the site.
+## 2. Themes
+* Logged-in users can create custom themes. 
+* Logged-in users can choose a background theme and enter a url for a custom background image.
+* Logged-in users can choose the background colors for their chess squares.
+* Logged-in users can toggle between their saved themes.
+* Logged-in users can edit their themes. 
+* Logged-in users can delete their saved themes.
 
 # Future Features
 ## 3. Live gameplay with a friend
